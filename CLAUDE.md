@@ -6,10 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Blueberry Template is a Flutter starter template (Korean-language project) with clean architecture, Material 3 theming, Riverpod 3.0 state management, easy_localization, and Firebase Crashlytics.
 
-- **Flutter Version:** 3.35.6 (managed via FVM)
+- **Flutter Version:** 3.38.9 (managed via FVM)
 - **Primary Language:** Korean (documentation and comments in Korean)
 - **State Management:** Riverpod 3.0
-- **Min SDK:** 3.8.1
+- **Min SDK:** 3.10.7
 
 ## Development Commands
 

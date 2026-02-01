@@ -1,4 +1,5 @@
 /// models/nutrition_info.dart
+/// 커밋용 주석 추가
 class NutritionInfo {
 /// [NutritionInfo] 생성자
   NutritionInfo({

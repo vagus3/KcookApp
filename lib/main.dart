@@ -7,7 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:template/core/controllers/theme_controller.dart';
 import 'package:template/core/themes/app_theme.dart';
 import 'package:template/features/todo/screens/nutrition_screen.dart';
-import 'package:template/features/todo/screens/sample_screen.dart';
+//import 'package:template/features/todo/screens/sample_screen.dart';
 import 'package:template/setup.dart';
 
 /// 앱 시작점

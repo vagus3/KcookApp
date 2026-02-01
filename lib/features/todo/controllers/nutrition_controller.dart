@@ -1,6 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:template/features/todo/models/nutrition_model.dart';
 
+/// 커밋용 주석 추가
+
 
 /// 영양 정보([NutritionInfo])를 관리하는 [NutritionNotifier]의 프로바이더.
 final nutritionProvider = NotifierProvider<NutritionNotifier, NutritionInfo>(
